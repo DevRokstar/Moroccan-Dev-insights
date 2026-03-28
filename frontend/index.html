@@ -1,0 +1,382 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+    <meta charset="UTF-8">
+    <link rel="icon" href="/frontend/assets/dev-logo.png" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <meta name="description" content="Mini rapport sur les développeurs marocains en 2026 : données, insights et contributions.">
+    <title>Moroccan Dev Insights 2026 · Mini Report 🇲🇦</title>
+    
+    <!-- Feuille de style principale -->
+    <link rel="stylesheet" href="style.css">
+    
+    <!-- Google Fonts & Font Awesome -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:opsz,wght@14..32,400;14..32,500;14..32,600;14..32,700&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.0.0/css/all.min.css">
+    
+    <!-- Chart.js pour les graphiques -->
+    <script src="https://cdn.jsdelivr.net/npm/chart.js@4.4.0/dist/chart.umd.min.js"></script>
+</head>
+<body>
+
+    <!-- Navigation principale -->
+    <nav class="site-nav" aria-label="Navigation principale">
+        <div class="nav-container">
+            <span class="logo" aria-label="Moroccan Dev Insights 2026">🇲🇦 DevInsights '26</span>
+
+            <div class="nav-links" role="tablist">
+                <a href="#" class="nav-link" data-tab="overview" role="tab" aria-selected="true" aria-controls="overview">Overview</a>
+                <a href="#" class="nav-link" data-tab="responses" role="tab" aria-selected="false" aria-controls="responses">Données</a>
+                <a href="#" class="nav-link" data-tab="add" role="tab" aria-selected="false" aria-controls="add">Contribuer</a>
+                <a href="#" class="nav-link" data-tab="insights" role="tab" aria-selected="false" aria-controls="insights">Insights</a>
+                <a href="#" class="nav-link" data-tab="visualizations" role="tab" aria-selected="false" aria-controls="visualizations">Visualisations</a>
+            </div>
+
+            <div class="nav-actions">
+                <button class="theme-toggle" id="themeToggle" aria-label="Basculer le mode sombre" title="Changer de thème">
+                    <i class="fas fa-moon"></i>
+                </button>
+                <button class="share-btn" id="shareInsights" aria-label="Partager le rapport" title="Copier le lien">
+                    <i class="fas fa-share-alt"></i> Partager
+                </button>
+                <!-- <button class="export-btn" id="exportData" aria-label="Exporter les données" title="Exporter en CSV">
+                    <i class="fas fa-download"></i> Exporter
+                </button> -->
+                <button class="translate-btn" id="translateBtn" aria-label="Traduire en anglais" title="Changer la langue">
+                    <i class="fas fa-globe"></i> EN
+                </button>
+            </div>
+        </div>
+    </nav>
+
+    <main>
+        <!-- Hero / en-tête du rapport -->
+        <header class="hero">
+            <div class="hero-content">
+                <p class="hero-eyebrow">Mini Survey · Printemps 2026</p>
+                <h1>Moroccan Dev <span class="gradient-text">Insights 2026</span></h1>
+                <p class="hero-description">
+                    <span class="stat-highlight" id="hero-total">0 développeurs</span> ont partagé leur vision du marché, 
+                    leurs compétences et leurs conseils. Une photographie unique de la nouvelle génération tech marocaine.
+                </p>
+                <div class="hero-badges">
+                    <span class="badge"><i class="far fa-calendar-alt" aria-hidden="true"></i> Données 2026</span>
+                    <span class="badge"><i class="fas fa-sync-alt" aria-hidden="true"></i> Live & modifiable</span>
+                    <span class="badge"><i class="fas fa-users" aria-hidden="true"></i> Panel mixte</span>
+                    <span class="badge"><i class="fas fa-chart-pie" aria-hidden="true"></i> 10 visualisations</span>
+                </div>
+            </div>
+        </header>
+
+        <!-- Section Overview -->
+<section id="overview" class="section-container active" role="tabpanel">
+    <!-- VIDÉO 1 : Présentation des filières -->
+    <div class="hero-video-section">
+        <div class="hero-video-card">
+            <div class="hero-video-header">
+                <span class="hero-video-badge">🎙️ Mini-podcast · Les filières tech</span>
+                <h2 class="hero-video-title">Nos expertises · Chaque membre présente sa filière</h2>
+                <p class="hero-video-subtitle">AI/ML · DevOps · Cloud · Cybersecurity · Data Science · Frontend · Backend . Game Development</p>
+            </div>
+            
+            <div class="hero-video-container">
+                <!-- Remplacez VIDEO1_ID par l'ID de votre vidéo -->
+                <iframe src="https://www.youtube.com/embed/VIDEO1_ID" 
+                        title="Présentation des filières tech par l'équipe"
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                </iframe>
+            </div>
+
+            <div class="hero-video-contributors">
+                <a href="https://www.instagram.com/redox888mod/" target="_blank" rel="noopener noreferrer">
+                    <span class="hero-contributor-tag">👤 Mohammed Radouane</span>
+                </a>
+                <a href="https://www.linkedin.com/in/adam-benazza-a01a2928b/" target="_blank" rel="noopener noreferrer">
+                    <span class="hero-contributor-tag">👤 Adam Benazza</span>
+                </a>
+                <a href="https://www.linkedin.com/in/anas-zyad/" target="_blank" rel="noopener noreferrer">
+                    <span class="hero-contributor-tag">👤 Anas Zyad</span>
+                </a>
+                <a href="https://www.linkedin.com/in/yasser-abdelmoumen-16935339a/" target="_blank" rel="noopener noreferrer">
+                    <span class="hero-contributor-tag">👤 Yasser Abdelmoumen</span>
+                </a>
+                <a href="https://www.linkedin.com/in/rida-dandane-308ba2332/" target="_blank" rel="noopener noreferrer">
+                    <span class="hero-contributor-tag">👤 Rida Dandane</span>
+                </a>
+                <a href="https://www.linkedin.com/in/abdennour-el-amrani-150bb235b/" target="_blank" rel="noopener noreferrer">
+                    <span class="hero-contributor-tag">👤 Abdennour El Amrani</span>
+                </a>
+                <a href="https://www.linkedin.com/in/najib-ward-05767b317/" target="_blank" rel="noopener noreferrer">
+                    <span class="hero-contributor-tag">👤 Najib Ward</span>
+                </a>
+            </div>
+        </div>
+    </div>
+
+    <div class="section-header">
+        <h2> Faits marquants</h2>
+        <p class="section-subtitle">Ce que nous apprennent les répondants en quelques chiffres.</p>
+    </div>
+
+    <div class="findings-grid" id="keyFindings"></div>
+    <div class="stats-grid" id="dashboard-stats"></div>
+    <div class="insights-grid" id="insightsCards"></div>
+
+    <!-- VIDÉO 2 : Contributions au projet - APRÈS LES STATS ET CENTRÉE -->
+    <div class="contributions-video-section">
+        <div class="contributions-video-card">
+            <div class="contributions-video-header">
+                <span class="contributions-video-badge">🛠️ Behind the scenes</span>
+                <h2 class="contributions-video-title">Nos réalisations · Chaque membre présente sa contribution</h2>
+                <p class="contributions-video-subtitle">Découvrez ce que chacun a apporté au projet Moroccan Dev Insights 2026</p>
+            </div>
+            
+            <div class="contributions-video-container">
+                <!-- Remplacez VIDEO2_ID par l'ID de votre vidéo -->
+                <iframe src="https://www.youtube.com/embed/VIDEO2_ID" 
+                        title="Contributions des membres au projet"
+                        frameborder="0" 
+                        allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture" 
+                        allowfullscreen>
+                </iframe>
+            </div>
+
+            <div class="contributions-video-contributors">
+                <span class="contributions-contributor-tag" data-id="1">👤 Mohammed Radouane</span>
+                <span class="contributions-contributor-tag" data-id="2">👤 Adam Benazza</span>
+                <span class="contributions-contributor-tag" data-id="3">👤 Anas Zyad</span>
+                <span class="contributions-contributor-tag" data-id="4">👤 Yasser Abdelmoumen</span>
+                <span class="contributions-contributor-tag" data-id="5">👤 Rida Dandane</span>
+                <span class="contributions-contributor-tag" data-id="6">👤 Abdennour El Amrani</span>
+                <span class="contributions-contributor-tag" data-id="7">👤 Najib Ward</span>
+            </div>
+
+            <div class="contributions-details">
+                <h4>Ce que vous allez découvrir :</h4>
+                <ul class="contributions-list">
+                    <li><i class="fas fa-code"></i> Développement Frontend & UI/UX</li>
+                    <li><i class="fas fa-database"></i> Backend & Base de données</li>
+                    <li><i class="fas fa-chart-bar"></i> Graphiques & Visualisations</li>
+                    <li><i class="fas fa-cloud"></i> Déploiement & Infrastructure</li>
+                    <li><i class="fas fa-test"></i> Tests & Qualité</li>
+                    <li><i class="fas fa-book"></i> Documentation & Contenu</li>
+                </ul>
+            </div>
+        </div>
+    </div>
+</section>
+        <!-- Section Réponses -->
+        <section id="responses" class="section-container" role="tabpanel">
+            <div class="section-header">
+                <h2> Réponses détaillées</h2>
+                <p class="section-subtitle">Explorez les retours individuels des participants.</p>
+
+                <div class="filters-bar">
+                    <div class="search-wrapper">
+                        <i class="fas fa-search" aria-hidden="true"></i>
+                        <input type="text" id="search-input" placeholder="Rechercher une entreprise, un pays..." aria-label="Rechercher dans les réponses">
+                    </div>
+                    <select id="level-filter" class="filter-select" aria-label="Filtrer par niveau">
+                        <option value="">Tous les niveaux</option>
+                        <option value="Junior">Junior</option>
+                        <option value="Mid-level">Mid-level</option>
+                        <option value="Senior">Senior</option>
+                    </select>
+                    <select id="company-filter" class="filter-select" aria-label="Filtrer par type d'entreprise">
+                        <option value="">Tous les types</option>
+                    </select>
+                </div>
+            </div>
+
+            <div id="responses-list" class="responses-grid"></div>
+        </section>
+
+        <!-- Section Ajout / Contribution -->
+        <section id="add" class="section-container" role="tabpanel">
+            <div class="section-header">
+                <h2> Contribuer au rapport</h2>
+                <p class="section-subtitle">Vous êtes dev au Maroc ? Ajoutez votre voix aux données 2026.</p>
+            </div>
+
+            <form id="response-form" class="elegant-form" novalidate>
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="level">Niveau <span class="required">*</span></label>
+                        <select id="level" required aria-required="true">
+                            <option value="">Sélectionnez</option>
+                            <option value="Junior">Junior</option>
+                            <option value="Mid-level">Mid-level</option>
+                            <option value="Senior">Senior</option>
+                        </select>
+                    </div>
+                    <div class="form-group">
+                        <label for="company_type">Type d'entreprise</label>
+                        <input type="text" id="company_type" placeholder="Startup, ESN, Big Tech...">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="country">Pays</label>
+                        <input type="text" id="country" placeholder="Maroc, France...">
+                    </div>
+                    <div class="form-group">
+                        <label for="years_experience">Années d'exp.</label>
+                        <input type="number" id="years_experience" min="0" max="50" placeholder="3">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="programming_language">Langage principal</label>
+                        <input type="text" id="programming_language" placeholder="Ex: JavaScript, Python">
+                    </div>
+                    <div class="form-group">
+                        <label for="technical_skills">Compétences clés</label>
+                        <input type="text" id="technical_skills" placeholder="React, Node.js, Docker (séparés par des virgules)">
+                    </div>
+                </div>
+
+                <div class="form-row">
+                    <div class="form-group">
+                        <label for="tools_students">Outils pour étudiants</label>
+                        <input type="text" id="tools_students" placeholder="Git, VS Code, Postman">
+                    </div>
+                    <div class="form-group">
+                        <label for="student_advice">Conseils aux étudiants</label>
+                        <input type="text" id="student_advice" placeholder="Pratiquez, contribuez à l'open source...">
+                    </div>
+                </div>
+
+                <div class="form-group">
+                    <label for="job_market_2026">Prédiction marché 2026</label>
+                    <textarea id="job_market_2026" rows="2" placeholder="IA, Cloud, Cybersécurité..."></textarea>
+                </div>
+
+                <button type="submit" class="btn-primary btn-large">
+                    <i class="fas fa-plus-circle" aria-hidden="true"></i> Ajouter ma réponse
+                </button>
+            </form>
+        </section>
+
+        <!-- Section Insights (Graphiques avancés) -->
+        <section id="insights" class="section-container" role="tabpanel">
+            <div class="section-header">
+                <h2>Analyse & répartition</h2>
+                <p class="section-subtitle">Distribution des profils et des réponses.</p>
+            </div>
+
+            <div class="charts-grid">
+                <div class="chart-card">
+                    <h3><i class="fas fa-chart-pie"></i> Par niveau</h3>
+                    <div id="level-chart" class="chart-bars"></div>
+                </div>
+                <div class="chart-card">
+                    <h3><i class="fas fa-building"></i> Types d'entreprises</h3>
+                    <div id="company-chart" class="chart-bars"></div>
+                </div>
+                <div class="chart-card">
+                    <h3><i class="fas fa-globe"></i> Localisation</h3>
+                    <div id="country-chart" class="chart-bars"></div>
+                </div>
+            </div>
+        </section>
+
+<!-- Section Visualisations -->
+<section id="visualizations" class="section-container" role="tabpanel">
+    <div class="section-header">
+        <h2>Visualisations avancées</h2>
+        <p class="section-subtitle">9 représentations interactives des données 2026</p>
+    </div>
+    
+    <div class="viz-grid">
+        <!-- Ligne 1 -->
+        <div class="viz-card">
+            <h3>🎯 Niveaux d'expérience</h3>
+            <canvas id="level-pie-chart"></canvas>
+        </div>
+        
+        <div class="viz-card">
+            <h3>🏢 Types d'entreprises</h3>
+            <canvas id="company-doughnut"></canvas>
+        </div>
+        
+        <div class="viz-card">
+            <h3>🌍 Répartition géographique</h3>
+            <canvas id="country-pie-chart"></canvas>
+        </div>
+        
+        <!-- Ligne 2 -->
+        <div class="viz-card">
+            <h3>💡 Compétences techniques</h3>
+            <canvas id="radar-chart"></canvas>
+        </div>
+        
+        <div class="viz-card">
+            <h3>🌐 Langages populaires</h3>
+            <canvas id="lang-horizontal"></canvas>
+        </div>
+        
+        <!-- Ligne 3 -->
+        <div class="viz-card">
+            <h3>🔥 Domaines qui recrutent</h3>
+            <canvas id="waterfall-chart"></canvas>
+        </div>
+        
+        <div class="viz-card">
+            <h3>📊 Niveau vs Entreprise</h3>
+            <canvas id="grouped-bar"></canvas>
+        </div>
+        
+        <!-- Ligne 4 -->
+        <div class="viz-card">
+            <h3>⚡ Compétences sous-évaluées</h3>
+            <canvas id="gauge-chart"></canvas>
+        </div>
+        
+        <div class="viz-card">
+            <h3>🫧 Expérience vs Compétences</h3>
+            <canvas id="bubble-chart"></canvas>
+        </div>
+    </div>
+</section>
+    </main>
+
+    <!-- Footer -->
+    <footer class="site-footer">
+        <div class="footer-content">
+            <p>🇲🇦 Moroccan Dev Insights Mini · 2026 — Inspiré par <a href="https://stateofdev.ma" target="_blank" rel="noopener noreferrer">StateOfDev.ma</a></p>
+            <p class="footer-credit">Données dynamiques · Interface contributive · 10 visualisations</p>
+        </div>
+    </footer>
+
+    <!-- Modal -->
+    <div id="responseModal" class="modal" role="dialog" aria-modal="true" aria-labelledby="modal-title">
+        <div class="modal-content">
+            <span class="close-modal" aria-label="Fermer">&times;</span>
+            <div id="modal-body"></div>
+        </div>
+    </div>
+
+    <!-- Toast Container -->
+    <div id="toastContainer" class="toast-container" aria-live="polite" aria-atomic="true"></div>
+
+    <!-- Script principal -->
+    <script src="script.js"></script>
+    <!-- Contributor Modal -->
+    <div id="contributorModal" class="modal hidden">
+        <div class="modal-content">
+            <span id="closeContributorModal">&times;</span>
+
+            <img id="contributor-img" />
+            <h2 id="contributor-name"></h2>
+            <p id="contributor-role"></p>
+            <p id="contributor-desc"></p>
+        </div>
+    </div>
+</body>
+</html>

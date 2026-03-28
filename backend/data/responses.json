@@ -1,0 +1,2993 @@
+{
+  "responses": [
+    {
+      "id": 1,
+      "timestamp": "2026/02/22 1:32:38 PM UTC+0",
+      "level": "Senior",
+      "company_type": "Startup",
+      "country": "Morocco",
+      "years_experience": 8,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Python",
+        "Java"
+      ],
+      "technical_skills": [
+        "Cloud (AWS, Azure, GCP)",
+        "Mobile Development",
+        "Backend Development",
+        "Full Stack",
+        "Cybersecurity"
+      ],
+      "tools_students": [
+        "Git",
+        "Linux",
+        "Postman",
+        "Testing frameworks"
+      ],
+      "student_advice": "Learn strong technical skills and build projects as much as possible.",
+      "job_market_2026": "Expanding rapidly",
+      "recruiters_prioritize": "Projects",
+      "cv_standout": "Strong measurable projects;GitHub portfolio;Certifications",
+      "common_mistakes": "Persuing big salaries rather than technical experiences where they can learn as juniors.",
+      "hiring_domains": [
+        "Cybersecurity",
+        "FinTech",
+        "Mobile Development",
+        "Web Development"
+      ],
+      "competitive_domains": [
+        "Backend Development",
+        "Full Stack",
+        "Mobile",
+        "Cybersecurity"
+      ],
+      "best_learning_companies": "Startups;Consulting firms",
+      "market_opinion": "Expanding rapidly",
+      "under_supplied_skills": [
+        "Systems and networking"
+      ]
+    },
+    {
+      "id": 2,
+      "timestamp": "2026/02/22 1:45:56 PM UTC+0",
+      "level": "Mid-level",
+      "company_type": "Big Tech",
+      "country": "Morocco",
+      "years_experience": 2,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Java",
+        "React"
+      ],
+      "technical_skills": [
+        "Data Structures & Algorithms",
+        "Mobile Development",
+        "AI / Machine Learning",
+        "Full Stack"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "CI/CD",
+        "Jira",
+        "Testing frameworks",
+        "Cloud platforms"
+      ],
+      "student_advice": "",
+      "job_market_2026": "Saturated for juniors",
+      "recruiters_prioritize": "Degree;Projects;Certifications;Communication skills;Internship experience",
+      "cv_standout": "Strong measurable projects;Clean structure;Internship experience;Certifications",
+      "common_mistakes": "Thinking they know everything",
+      "hiring_domains": [
+        "AI / Machine Learning",
+        "Data Engineering",
+        "Cybersecurity",
+        "Cloud & DevOps",
+        "Mobile Development"
+      ],
+      "competitive_domains": [
+        "AI / ML",
+        "Frontend Development",
+        "Backend Development",
+        "Full Stack",
+        "Mobile",
+        "Data Science",
+        "DevOps",
+        "Cybersecurity"
+      ],
+      "best_learning_companies": "Startups",
+      "market_opinion": "Saturated for juniors",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 3,
+      "timestamp": "2026/02/22 1:55:25 PM UTC+0",
+      "level": "Junior",
+      "company_type": "Big Tech",
+      "country": "Morocco",
+      "years_experience": 1,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Java",
+        "Kotlin"
+      ],
+      "technical_skills": [
+        "Data Structures & Algorithms",
+        "DevOps",
+        "Cloud (AWS, Azure, GCP)",
+        "AI / Machine Learning",
+        "Full Stack"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Linux",
+        "CI/CD",
+        "Kubernetes",
+        "Postman"
+      ],
+      "student_advice": "",
+      "job_market_2026": "Stable but competitive;Saturated for juniors",
+      "recruiters_prioritize": "Projects;Certifications;Communication skills;Internship experience",
+      "cv_standout": "Strong measurable projects;Internship experience;GitHub portfolio;Certifications",
+      "common_mistakes": "",
+      "hiring_domains": [
+        "AI / Machine Learning",
+        "Data Engineering",
+        "Cybersecurity",
+        "Cloud & DevOps",
+        "Web Development"
+      ],
+      "competitive_domains": [
+        "AI / ML",
+        "Full Stack",
+        "DevOps"
+      ],
+      "best_learning_companies": "Scale-ups;Big tech companies",
+      "market_opinion": "Stable but competitive;Saturated for juniors",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 4,
+      "timestamp": "2026/02/22 2:01:14 PM UTC+0",
+      "level": "Junior",
+      "company_type": "Big Tech",
+      "country": "Morocco",
+      "years_experience": 2,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Python",
+        "C"
+      ],
+      "technical_skills": [
+        "Data Structures & Algorithms",
+        "System Design",
+        "Cloud (AWS, Azure, GCP)",
+        "AI / Machine Learning",
+        "Backend Development",
+        "Cybersecurity",
+        "Frontend Development"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Linux",
+        "CI/CD",
+        "Testing frameworks",
+        "Cloud platforms"
+      ],
+      "student_advice": "Autoformation",
+      "job_market_2026": "Stable but competitive",
+      "recruiters_prioritize": "Projects;Communication skills;Internship experience",
+      "cv_standout": "Strong measurable projects;Clean structure;Internship experience",
+      "common_mistakes": "Applying late, low/high confidence",
+      "hiring_domains": [
+        "AI / Machine Learning",
+        "Data Engineering",
+        "Cybersecurity",
+        "Cloud & DevOps",
+        "Web Development"
+      ],
+      "competitive_domains": [
+        "Backend Development",
+        "Full Stack",
+        "Data Science",
+        "Cybersecurity"
+      ],
+      "best_learning_companies": "Big tech companies;Consulting firms;Freelance/contracting",
+      "market_opinion": "Stable but competitive",
+      "under_supplied_skills": [
+        "Cybersecurity"
+      ]
+    },
+    {
+      "id": 5,
+      "timestamp": "2026/02/22 2:03:08 PM UTC+0",
+      "level": "Junior",
+      "company_type": "Bank",
+      "country": "Morocco",
+      "years_experience": 2,
+      "programming_language": "Java",
+      "programming_languages": [
+        "Java"
+      ],
+      "technical_skills": [
+        "Data Structures & Algorithms",
+        "DevOps"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "CI/CD",
+        "Postman"
+      ],
+      "student_advice": "",
+      "job_market_2026": "Easier for experienced engineers than juniors",
+      "recruiters_prioritize": "Degree;Communication skills",
+      "cv_standout": "Clean structure",
+      "common_mistakes": "",
+      "hiring_domains": [
+        "AI / Machine Learning",
+        "Cybersecurity"
+      ],
+      "competitive_domains": [
+        "Frontend Development",
+        "Backend Development",
+        "Data Science",
+        "Cybersecurity"
+      ],
+      "best_learning_companies": "Startups;Consulting firms",
+      "market_opinion": "Easier for experienced engineers than juniors",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 6,
+      "timestamp": "2026/02/22 2:04:22 PM UTC+0",
+      "level": "Senior",
+      "company_type": "Consulting firm",
+      "country": "France",
+      "years_experience": 8,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Java"
+      ],
+      "technical_skills": [
+        "Backend Development",
+        "Full Stack",
+        "Frontend Development"
+      ],
+      "tools_students": [
+        "Git",
+        "CI/CD",
+        "Jira",
+        "Postman"
+      ],
+      "student_advice": "",
+      "job_market_2026": "Saturated for juniors;Easier for experienced engineers than juniors",
+      "recruiters_prioritize": "Projects;Communication skills",
+      "cv_standout": "Strong measurable projects;Clean structure",
+      "common_mistakes": "",
+      "hiring_domains": [
+        "Web Development"
+      ],
+      "competitive_domains": [
+        "Frontend Development",
+        "Backend Development",
+        "Full Stack"
+      ],
+      "best_learning_companies": "Big tech companies;Consulting firms",
+      "market_opinion": "Saturated for juniors;Easier for experienced engineers than juniors",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 7,
+      "timestamp": "2026/02/22 2:15:25 PM UTC+0",
+      "level": "Junior",
+      "company_type": "Startup",
+      "country": "Morocco",
+      "years_experience": 2,
+      "programming_language": "Python",
+      "programming_languages": [
+        "Python",
+        "Rust"
+      ],
+      "technical_skills": [
+        "Data Structures & Algorithms",
+        "System Design",
+        "DevOps",
+        "Cloud (AWS, Azure, GCP)",
+        "AI / Machine Learning",
+        "Backend Development",
+        "Embedded Systems"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Linux",
+        "CI/CD",
+        "Kubernetes",
+        "Jira",
+        "Postman",
+        "Testing frameworks",
+        "Cloud platforms"
+      ],
+      "student_advice": "Gather experience in freelancing",
+      "job_market_2026": "Saturated for juniors;Easier for experienced engineers than juniors",
+      "recruiters_prioritize": "Internship experience",
+      "cv_standout": "Strong measurable projects;Internship experience;GitHub portfolio;Open-source contributions;Certifications",
+      "common_mistakes": "Not adapting resume for each Job",
+      "hiring_domains": [
+        "AI / Machine Learning",
+        "Data Engineering",
+        "Cloud & DevOps"
+      ],
+      "competitive_domains": [
+        "Frontend Development",
+        "Backend Development",
+        "Full Stack"
+      ],
+      "best_learning_companies": "Startups;Big tech companies;Freelance/contracting",
+      "market_opinion": "Saturated for juniors;Easier for experienced engineers than juniors",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 8,
+      "timestamp": "2026/02/22 2:16:24 PM UTC+0",
+      "level": "Junior",
+      "company_type": "Big Tech",
+      "country": "Morocco",
+      "years_experience": 2,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Python",
+        "Java"
+      ],
+      "technical_skills": [
+        "Data Structures & Algorithms",
+        "DevOps",
+        "Cloud (AWS, Azure, GCP)",
+        "AI / Machine Learning"
+      ],
+      "tools_students": [
+        "Linux",
+        "CI/CD",
+        "Jira"
+      ],
+      "student_advice": "",
+      "job_market_2026": "Expanding rapidly",
+      "recruiters_prioritize": "Projects;Communication skills",
+      "cv_standout": "Strong measurable projects;Clean structure",
+      "common_mistakes": "",
+      "hiring_domains": [
+        "AI / Machine Learning",
+        "Cloud & DevOps",
+        "Web Development"
+      ],
+      "competitive_domains": [
+        "AI / ML",
+        "Frontend Development",
+        "Backend Development",
+        "DevOps"
+      ],
+      "best_learning_companies": "Big tech companies;Government",
+      "market_opinion": "Expanding rapidly",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 9,
+      "timestamp": "2026/02/22 2:32:07 PM UTC+0",
+      "level": "Junior",
+      "company_type": "Startup",
+      "country": "Morocco",
+      "years_experience": 2,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Python",
+        "Java"
+      ],
+      "technical_skills": [
+        "Data Structures & Algorithms",
+        "DevOps",
+        "Full Stack",
+        "Cybersecurity"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Testing frameworks"
+      ],
+      "student_advice": "Focus on mastering the fundamentals (algorithms, data structures, databases, OOP). • Build real projects and publish them on GitHub. • Learn cloud and deployment basics, not just coding. • Practice explaining your technical decisions clearly. • Develop soft skills: communication, teamwork, and adaptability. • Stay curious and keep learning, as technology evolves quickly. Students who combine solid technical foundations with practical experience and a growth mindset will have a strong advantage in the job market.",
+      "job_market_2026": "Easier for experienced engineers than juniors",
+      "recruiters_prioritize": "Projects;Certifications;Communication skills;Internship experience",
+      "cv_standout": "Strong measurable projects;Clean structure;GitHub portfolio;Certifications",
+      "common_mistakes": "Common mistakes junior candidates make include: • Lack of strong fundamentals in algorithms, data structures, and object-oriented programming. • Not having practical projects or a portfolio to demonstrate their skills. • Difficulty explaining their technical choices and problem-solving approach clearly. • Underestimating the importance of soft skills such as communication, teamwork, and time management. • Submitting a generic or poorly structured CV that is not tailored to the job position. Junior candidates who stand out are those who show strong learning ability, curiosity, and a professional attitude.",
+      "hiring_domains": [
+        "Web Development"
+      ],
+      "competitive_domains": [
+        "Mobile",
+        "Data Science"
+      ],
+      "best_learning_companies": "Startups",
+      "market_opinion": "Easier for experienced engineers than juniors",
+      "under_supplied_skills": [
+        "Currently, the most under-supplied skills include: \t•\tStrong problem-solving and system design skills. \t•\tCloud computing and DevOps (CI/CD, Docker, Kubernetes). \t•\tCybersecurity fundamentals. \t•\tAI and data-related skills (data engineering, machine learning basics). \t•\tStrong communication and collaboration skills in agile environments.  Many candidates know basic programming, but fewer have practical experience with real-world architectures, scalability, and production environments."
+      ]
+    },
+    {
+      "id": 10,
+      "timestamp": "2026/02/22 2:35:40 PM UTC+0",
+      "level": "Senior",
+      "company_type": "Bank",
+      "country": "Morocco",
+      "years_experience": 8,
+      "programming_language": "Transact temenos",
+      "programming_languages": [
+        "Transact temenos"
+      ],
+      "technical_skills": [
+        "AI / Machine Learning",
+        "Full Stack"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Cloud platforms"
+      ],
+      "student_advice": "",
+      "job_market_2026": "Expanding rapidly",
+      "recruiters_prioritize": "Projects;Certifications;Communication skills",
+      "cv_standout": "Clean structure",
+      "common_mistakes": "",
+      "hiring_domains": [
+        "Cybersecurity",
+        "Cloud & DevOps"
+      ],
+      "competitive_domains": [
+        "AI / ML",
+        "Cybersecurity"
+      ],
+      "best_learning_companies": "Startups",
+      "market_opinion": "Expanding rapidly",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 11,
+      "timestamp": "2026/02/22 2:41:59 PM UTC+0",
+      "level": "Mid-level",
+      "company_type": "Consulting firm",
+      "country": "Morocco",
+      "years_experience": 4,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Java"
+      ],
+      "technical_skills": [
+        "Data Structures & Algorithms",
+        "System Design",
+        "Cloud (AWS, Azure, GCP)",
+        "AI / Machine Learning"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "CI/CD",
+        "Kubernetes",
+        "Postman"
+      ],
+      "student_advice": "Good luck",
+      "job_market_2026": "Stable but competitive;Saturated for juniors",
+      "recruiters_prioritize": "Degree;Projects;Communication skills;Internship experience;Flexibility",
+      "cv_standout": "Strong measurable projects;Clean structure;Internship experience;Certifications",
+      "common_mistakes": "",
+      "hiring_domains": [
+        "Data Engineering",
+        "Cybersecurity",
+        "Mobile Development",
+        "Web Development"
+      ],
+      "competitive_domains": [
+        "AI / ML",
+        "Frontend Development",
+        "Backend Development",
+        "Full Stack",
+        "Mobile",
+        "Data Science",
+        "DevOps",
+        "Cybersecurity"
+      ],
+      "best_learning_companies": "Startups",
+      "market_opinion": "Stable but competitive;Saturated for juniors",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 12,
+      "timestamp": "2026/02/22 3:16:06 PM UTC+0",
+      "level": "Senior",
+      "company_type": "Big Tech",
+      "country": "Morocco",
+      "years_experience": 8,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Python",
+        "Java"
+      ],
+      "technical_skills": [
+        "Data Structures & Algorithms",
+        "Full Stack"
+      ],
+      "tools_students": [
+        "Git",
+        "Kubernetes",
+        "Jira",
+        "Postman",
+        "Testing frameworks"
+      ],
+      "student_advice": "",
+      "job_market_2026": "",
+      "recruiters_prioritize": "Degree;Projects;Communication skills",
+      "cv_standout": "Strong measurable projects",
+      "common_mistakes": "",
+      "hiring_domains": [],
+      "competitive_domains": [],
+      "best_learning_companies": "",
+      "market_opinion": "",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 13,
+      "timestamp": "2026/02/22 3:18:21 PM UTC+0",
+      "level": "Senior",
+      "company_type": "Consulting firm",
+      "country": "Canada",
+      "years_experience": 8,
+      "programming_language": "Java",
+      "programming_languages": [
+        "Java"
+      ],
+      "technical_skills": [
+        "DevOps",
+        "Cloud (AWS, Azure, GCP)",
+        "AI / Machine Learning",
+        "Backend Development"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "CI/CD",
+        "Kubernetes",
+        "Cloud platforms"
+      ],
+      "student_advice": "",
+      "job_market_2026": "Easier for experienced engineers than juniors",
+      "recruiters_prioritize": "Degree;Projects;Certifications;Communication skills;Internship experience",
+      "cv_standout": "Strong measurable projects;Clean structure;Internship experience;GitHub portfolio;Open-source contributions;Certifications",
+      "common_mistakes": "",
+      "hiring_domains": [
+        "AI / Machine Learning",
+        "Data Engineering",
+        "Cloud & DevOps"
+      ],
+      "competitive_domains": [
+        "AI / ML",
+        "Full Stack",
+        "Data Science",
+        "DevOps",
+        "Cybersecurity"
+      ],
+      "best_learning_companies": "Startups;Big tech companies;Consulting firms",
+      "market_opinion": "Easier for experienced engineers than juniors",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 14,
+      "timestamp": "2026/02/22 4:07:00 PM UTC+0",
+      "level": "Mid-level",
+      "company_type": "Banque",
+      "country": "Morocco",
+      "years_experience": 4,
+      "programming_language": "Python",
+      "programming_languages": [
+        "Python",
+        "Java"
+      ],
+      "technical_skills": [
+        "Data Structures & Algorithms",
+        "DevOps",
+        "Cloud (AWS, Azure, GCP)",
+        "AI / Machine Learning"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Linux",
+        "CI/CD",
+        "Kubernetes",
+        "Jira",
+        "Postman"
+      ],
+      "student_advice": "",
+      "job_market_2026": "Stable but competitive;Easier for experienced engineers than juniors",
+      "recruiters_prioritize": "Degree;Projects;Certifications;Communication skills",
+      "cv_standout": "Strong measurable projects;Clean structure;Internship experience;GitHub portfolio",
+      "common_mistakes": "",
+      "hiring_domains": [
+        "AI / Machine Learning",
+        "Data Engineering",
+        "Cloud & DevOps",
+        "Web Development"
+      ],
+      "competitive_domains": [
+        "Full Stack",
+        "Data Science",
+        "DevOps",
+        "Cybersecurity"
+      ],
+      "best_learning_companies": "Startups;Big tech companies;Consulting firms",
+      "market_opinion": "Stable but competitive;Easier for experienced engineers than juniors",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 15,
+      "timestamp": "2026/02/22 4:11:51 PM UTC+0",
+      "level": "Senior",
+      "company_type": "Consulting firm",
+      "country": "Morocco",
+      "years_experience": 8,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Java"
+      ],
+      "technical_skills": [
+        "Data Structures & Algorithms",
+        "System Design",
+        "Cloud (AWS, Azure, GCP)",
+        "AI / Machine Learning",
+        "Full Stack"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Linux",
+        "DSA, Problem Solving"
+      ],
+      "student_advice": "Learning and understanding",
+      "job_market_2026": "Easier for experienced engineers than juniors",
+      "recruiters_prioritize": "Degree;Projects;Skills (tech)",
+      "cv_standout": "Clean structure;Genuine",
+      "common_mistakes": "Fake Resume",
+      "hiring_domains": [
+        "AI / Machine Learning",
+        "Cybersecurity",
+        "Cloud & DevOps",
+        "FinTech",
+        "Mobile Development",
+        "Web Development"
+      ],
+      "competitive_domains": [
+        "Full Stack"
+      ],
+      "best_learning_companies": "Startups;Big tech companies",
+      "market_opinion": "Easier for experienced engineers than juniors",
+      "under_supplied_skills": [
+        "No precise Data"
+      ]
+    },
+    {
+      "id": 16,
+      "timestamp": "2026/02/22 4:31:28 PM UTC+0",
+      "level": "Senior",
+      "company_type": "Consulting firm",
+      "country": "Morocco",
+      "years_experience": 4,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Python",
+        "Java",
+        "C#"
+      ],
+      "technical_skills": [
+        "Data Structures & Algorithms",
+        "System Design",
+        "Cloud (AWS, Azure, GCP)",
+        "AI / Machine Learning",
+        "Cybersecurity"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Linux",
+        "CI/CD",
+        "Jira"
+      ],
+      "student_advice": "",
+      "job_market_2026": "Stable but competitive;Saturated for juniors;Easier for experienced engineers than juniors",
+      "recruiters_prioritize": "Degree;Projects;Communication skills",
+      "cv_standout": "Strong measurable projects;Clean structure;Internship experience;Open-source contributions;Certifications",
+      "common_mistakes": "",
+      "hiring_domains": [
+        "AI / Machine Learning",
+        "Cybersecurity",
+        "Web Development"
+      ],
+      "competitive_domains": [
+        "Frontend Development",
+        "Backend Development",
+        "Full Stack"
+      ],
+      "best_learning_companies": "Startups;Scale-ups;Freelance/contracting",
+      "market_opinion": "Stable but competitive;Saturated for juniors;Easier for experienced engineers than juniors",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 17,
+      "timestamp": "2026/02/22 6:15:27 PM UTC+0",
+      "level": "Junior",
+      "company_type": "Big Tech",
+      "country": "France",
+      "years_experience": 1,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Java",
+        "C#"
+      ],
+      "technical_skills": [
+        "DevOps",
+        "Full Stack",
+        "Cybersecurity"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Linux",
+        "CI/CD",
+        "Kubernetes",
+        "Jira",
+        "Postman",
+        "Testing frameworks",
+        "Cloud platforms"
+      ],
+      "student_advice": "",
+      "job_market_2026": "Expanding rapidly;Stable but competitive;Saturated for juniors",
+      "recruiters_prioritize": "Certifications;Communication skills;Internship experience",
+      "cv_standout": "Strong measurable projects;Clean structure;Open-source contributions;Certifications",
+      "common_mistakes": "",
+      "hiring_domains": [
+        "AI / Machine Learning",
+        "Data Engineering",
+        "SaaS / B2B Platforms",
+        "E-commerce",
+        "Web Development"
+      ],
+      "competitive_domains": [
+        "AI / ML",
+        "Mobile",
+        "DevOps",
+        "Cybersecurity"
+      ],
+      "best_learning_companies": "Startups;Consulting firms;Freelance/contracting;Government",
+      "market_opinion": "Expanding rapidly;Stable but competitive;Saturated for juniors",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 18,
+      "timestamp": "2026/02/22 7:10:44 PM UTC+0",
+      "level": "Senior",
+      "company_type": "Big Tech",
+      "country": "Morocco",
+      "years_experience": 8,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Java",
+        "C#"
+      ],
+      "technical_skills": [
+        "DevOps",
+        "Cloud (AWS, Azure, GCP)",
+        "AI / Machine Learning",
+        "Full Stack"
+      ],
+      "tools_students": [
+        "Git",
+        "Linux",
+        "Postman",
+        "Testing frameworks",
+        "Cloud platforms"
+      ],
+      "student_advice": "Communication skills",
+      "job_market_2026": "Stable but competitive;Easier for experienced engineers than juniors",
+      "recruiters_prioritize": "Communication skills;Internship experience",
+      "cv_standout": "Strong measurable projects;Internship experience;Certifications",
+      "common_mistakes": "",
+      "hiring_domains": [
+        "AI / Machine Learning",
+        "Data Engineering",
+        "Cloud & DevOps"
+      ],
+      "competitive_domains": [
+        "AI / ML",
+        "Full Stack",
+        "Data Science"
+      ],
+      "best_learning_companies": "Startups",
+      "market_opinion": "Stable but competitive;Easier for experienced engineers than juniors",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 19,
+      "timestamp": "2026/02/22 7:40:21 PM UTC+0",
+      "level": "Junior",
+      "company_type": "Consulting firm",
+      "country": "Morocco",
+      "years_experience": 2,
+      "programming_language": "Python",
+      "programming_languages": [
+        "Python",
+        "Java",
+        "C#"
+      ],
+      "technical_skills": [
+        "DevOps",
+        "Cloud (AWS, Azure, GCP)",
+        "AI / Machine Learning",
+        "Backend Development",
+        "Cybersecurity"
+      ],
+      "tools_students": [
+        "Git",
+        "Linux",
+        "CI/CD",
+        "Postman",
+        "Testing frameworks",
+        "Cloud platforms"
+      ],
+      "student_advice": "",
+      "job_market_2026": "Easier for experienced engineers than juniors",
+      "recruiters_prioritize": "Degree;Certifications;Communication skills",
+      "cv_standout": "Strong measurable projects;Clean structure;GitHub portfolio;Certifications",
+      "common_mistakes": "",
+      "hiring_domains": [
+        "Data Engineering",
+        "Cybersecurity",
+        "Web Development"
+      ],
+      "competitive_domains": [
+        "Backend Development",
+        "Full Stack",
+        "DevOps",
+        "Cybersecurity"
+      ],
+      "best_learning_companies": "Big tech companies",
+      "market_opinion": "Easier for experienced engineers than juniors",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 20,
+      "timestamp": "2026/02/22 9:01:41 PM UTC+0",
+      "level": "Senior",
+      "company_type": "Big Tech",
+      "country": "USA",
+      "years_experience": 10,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Python",
+        "C++",
+        "Kotlin",
+        "Go"
+      ],
+      "technical_skills": [
+        "Data Structures & Algorithms",
+        "System Design",
+        "DevOps",
+        "Cloud (AWS, Azure, GCP)",
+        "Mobile Development",
+        "AI / Machine Learning",
+        "Backend Development",
+        "Full Stack",
+        "Cybersecurity",
+        "Embedded Systems",
+        "Frontend Development"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Linux",
+        "CI/CD",
+        "Kubernetes",
+        "Postman"
+      ],
+      "student_advice": "",
+      "job_market_2026": "Saturated for juniors",
+      "recruiters_prioritize": "Communication skills",
+      "cv_standout": "Clean structure",
+      "common_mistakes": "Distraction",
+      "hiring_domains": [
+        "AI / Machine Learning"
+      ],
+      "competitive_domains": [
+        "Frontend Development"
+      ],
+      "best_learning_companies": "Freelance/contracting",
+      "market_opinion": "Saturated for juniors",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 21,
+      "timestamp": "2026/02/22 9:07:09 PM UTC+0",
+      "level": "Junior",
+      "company_type": "Government",
+      "country": "Morocco",
+      "years_experience": 2,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Python",
+        "Java"
+      ],
+      "technical_skills": [
+        "Data Structures & Algorithms",
+        "DevOps",
+        "Cloud (AWS, Azure, GCP)",
+        "AI / Machine Learning",
+        "Full Stack"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Jira",
+        "Postman"
+      ],
+      "student_advice": "",
+      "job_market_2026": "Stable but competitive",
+      "recruiters_prioritize": "Projects;Certifications;Communication skills;Internship experience",
+      "cv_standout": "Strong measurable projects;Internship experience;Certifications",
+      "common_mistakes": "",
+      "hiring_domains": [
+        "Data Engineering",
+        "Web Development"
+      ],
+      "competitive_domains": [
+        "AI / ML",
+        "Full Stack",
+        "Data Science"
+      ],
+      "best_learning_companies": "Startups;Big tech companies",
+      "market_opinion": "Stable but competitive",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 22,
+      "timestamp": "2026/02/22 9:13:20 PM UTC+0",
+      "level": "Junior",
+      "company_type": "",
+      "country": "France",
+      "years_experience": 1,
+      "programming_language": "Python",
+      "programming_languages": [
+        "Python",
+        "C++"
+      ],
+      "technical_skills": [
+        "Data Structures & Algorithms",
+        "Cloud (AWS, Azure, GCP)",
+        "AI / Machine Learning"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Linux",
+        "Jira",
+        "Postman"
+      ],
+      "student_advice": "I need to know it too",
+      "job_market_2026": "Easier for experienced engineers than juniors",
+      "recruiters_prioritize": "Degree",
+      "cv_standout": "Clean structure;Internship experience;GitHub portfolio;Certifications",
+      "common_mistakes": "I dont know im a Junior so me too i need to know",
+      "hiring_domains": [
+        "AI / Machine Learning",
+        "Data Engineering"
+      ],
+      "competitive_domains": [
+        "AI / ML"
+      ],
+      "best_learning_companies": "Startups",
+      "market_opinion": "Easier for experienced engineers than juniors",
+      "under_supplied_skills": [
+        "Coding not vibe coding"
+      ]
+    },
+    {
+      "id": 23,
+      "timestamp": "2026/02/22 9:50:58 PM UTC+0",
+      "level": "Junior",
+      "company_type": "Mid-size company",
+      "country": "Morocco",
+      "years_experience": 1,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Python",
+        "Java"
+      ],
+      "technical_skills": [
+        "System Design",
+        "DevOps",
+        "AI / Machine Learning",
+        "Full Stack"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Linux",
+        "Cloud platforms"
+      ],
+      "student_advice": "Make a lots of side projects related to your field and adapt your resume to each job post.",
+      "job_market_2026": "Saturated for juniors",
+      "recruiters_prioritize": "Degree;Communication skills",
+      "cv_standout": "Strong measurable projects",
+      "common_mistakes": "Not understanding well the business need through lack of communication and lack of optimization. But when it comes to programming LLMs can do most of it.",
+      "hiring_domains": [
+        "AI / Machine Learning",
+        "Data Engineering",
+        "Cloud & DevOps",
+        "SaaS / B2B Platforms",
+        "Web Development"
+      ],
+      "competitive_domains": [
+        "Data Science"
+      ],
+      "best_learning_companies": "Startups",
+      "market_opinion": "Saturated for juniors",
+      "under_supplied_skills": [
+        "Real understanding of the basics."
+      ]
+    },
+    {
+      "id": 24,
+      "timestamp": "2026/02/22 10:15:55 PM UTC+0",
+      "level": "Junior",
+      "company_type": "Consulting firm",
+      "country": "Morocco",
+      "years_experience": 1,
+      "programming_language": "Python",
+      "programming_languages": [
+        "Python",
+        "Java",
+        "C#",
+        "C++"
+      ],
+      "technical_skills": [
+        "Data Structures & Algorithms",
+        "System Design",
+        "DevOps",
+        "Cloud (AWS, Azure, GCP)",
+        "AI / Machine Learning"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Linux",
+        "CI/CD",
+        "Jira"
+      ],
+      "student_advice": "Belivieng in the impact of what they are doing",
+      "job_market_2026": "Easier for experienced engineers than juniors",
+      "recruiters_prioritize": "Projects;Certifications;Communication skills;Internship experience",
+      "cv_standout": "Strong measurable projects;Internship experience;Certifications",
+      "common_mistakes": "Neglecting Softskills",
+      "hiring_domains": [
+        "Data Engineering",
+        "Cloud & DevOps",
+        "Web Development"
+      ],
+      "competitive_domains": [
+        "Backend Development",
+        "Full Stack",
+        "DevOps"
+      ],
+      "best_learning_companies": "Startups;Scale-ups;Big tech companies;Consulting firms;Freelance/contracting;Government",
+      "market_opinion": "Easier for experienced engineers than juniors",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 25,
+      "timestamp": "2026/02/23 12:00:27 AM UTC+0",
+      "level": "Senior",
+      "company_type": "Government",
+      "country": "Morocco",
+      "years_experience": 8,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Java"
+      ],
+      "technical_skills": [
+        "Cloud (AWS, Azure, GCP)",
+        "AI / Machine Learning",
+        "Full Stack",
+        "Cybersecurity"
+      ],
+      "tools_students": [
+        "Git",
+        "Linux",
+        "Jira",
+        "Postman"
+      ],
+      "student_advice": "Soft skills…",
+      "job_market_2026": "Easier for experienced engineers than juniors",
+      "recruiters_prioritize": "Degree;Projects;Communication skills",
+      "cv_standout": "Strong measurable projects;Clean structure",
+      "common_mistakes": "Lies",
+      "hiring_domains": [
+        "Cybersecurity",
+        "Web Development"
+      ],
+      "competitive_domains": [
+        "Data Science",
+        "DevOps",
+        "Cybersecurity"
+      ],
+      "best_learning_companies": "Startups",
+      "market_opinion": "Easier for experienced engineers than juniors",
+      "under_supplied_skills": [
+        "Serious"
+      ]
+    },
+    {
+      "id": 26,
+      "timestamp": "2026/02/23 10:36:15 AM UTC+0",
+      "level": "Mid-level",
+      "company_type": "Government",
+      "country": "Morocco",
+      "years_experience": 4,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Python",
+        "Java"
+      ],
+      "technical_skills": [
+        "Data Structures & Algorithms",
+        "DevOps",
+        "Cloud (AWS, Azure, GCP)",
+        "Backend Development",
+        "Full Stack"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Linux",
+        "Postman",
+        "A programming language depending on your desired career AI -> python , dev -> Java/JS"
+      ],
+      "student_advice": "Kolshi ayl9a khdma nsha allah kolshi endo nasib dialo kitsenah o mat9arnosh raskom surtout. Ila flan jato amazon wla google layserr lih , y9dr ykon competant elik o y9dr la, dqshi arza9 o safi. 7afdo 3la slatkom o.b9aw 9rab mn lah o rbi 3win",
+      "job_market_2026": "Saturated for juniors;Easier for experienced engineers than juniors",
+      "recruiters_prioritize": "Degree;Projects;Certifications;Communication skills;Internship experience",
+      "cv_standout": "Strong measurable projects;Clean structure;Internship experience;GitHub portfolio;Open-source contributions;Certifications",
+      "common_mistakes": "IT job market is tough. Students should have stamina to apply and never give up. Consider internships abroad also. Applying is a game number. Be like a robot and apply for at least 100+ job posts, then you can say that you are searching for a job/internship. Also go for certifications , java 17 is free for moroccans students. Take care of your github and linkedin. Invest in personal branding",
+      "hiring_domains": [],
+      "competitive_domains": [],
+      "best_learning_companies": "Startups",
+      "market_opinion": "Saturated for juniors;Easier for experienced engineers than juniors",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 27,
+      "timestamp": "2026/02/23 7:27:37 PM UTC+0",
+      "level": "Junior",
+      "company_type": "Big Tech",
+      "country": "Morocco",
+      "years_experience": 2,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Python",
+        "Java"
+      ],
+      "technical_skills": [
+        "AI / Machine Learning",
+        "Backend Development",
+        "Frontend Development"
+      ],
+      "tools_students": [
+        "Git",
+        "Jira",
+        "Postman"
+      ],
+      "student_advice": "",
+      "job_market_2026": "Stable but competitive",
+      "recruiters_prioritize": "Projects;Certifications;Communication skills",
+      "cv_standout": "Strong measurable projects;Clean structure;Certifications",
+      "common_mistakes": "",
+      "hiring_domains": [
+        "AI / Machine Learning",
+        "Cybersecurity",
+        "Web Development"
+      ],
+      "competitive_domains": [
+        "AI / ML"
+      ],
+      "best_learning_companies": "Startups;Freelance/contracting",
+      "market_opinion": "Stable but competitive",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 28,
+      "timestamp": "2026/02/23 7:30:56 PM UTC+0",
+      "level": "Mid-level",
+      "company_type": "Organisation",
+      "country": "Morocco",
+      "years_experience": 2,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Java",
+        "Kotlin"
+      ],
+      "technical_skills": [
+        "Data Structures & Algorithms",
+        "Cloud (AWS, Azure, GCP)",
+        "AI / Machine Learning",
+        "Full Stack"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Linux",
+        "CI/CD",
+        "Jira",
+        "Postman"
+      ],
+      "student_advice": "Build real project. Not just diplomas",
+      "job_market_2026": "Stable but competitive",
+      "recruiters_prioritize": "Projects",
+      "cv_standout": "Strong measurable projects",
+      "common_mistakes": "Poor communication weak fundamentals no preparation",
+      "hiring_domains": [
+        "AI / Machine Learning",
+        "Data Engineering",
+        "Cloud & DevOps"
+      ],
+      "competitive_domains": [
+        "AI / ML",
+        "Full Stack",
+        "Data Science"
+      ],
+      "best_learning_companies": "Big tech companies",
+      "market_opinion": "Stable but competitive",
+      "under_supplied_skills": [
+        "Ai/ Machine learning data analysis"
+      ]
+    },
+    {
+      "id": 29,
+      "timestamp": "2026/02/24 9:50:15 AM UTC+0",
+      "level": "Senior",
+      "company_type": "Bank",
+      "country": "Morocco",
+      "years_experience": 8,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Java"
+      ],
+      "technical_skills": [
+        "Data Structures & Algorithms",
+        "DevOps",
+        "AI / Machine Learning",
+        "Full Stack"
+      ],
+      "tools_students": [
+        "Git",
+        "Testing frameworks",
+        "Cloud platforms"
+      ],
+      "student_advice": "",
+      "job_market_2026": "",
+      "recruiters_prioritize": "Projects",
+      "cv_standout": "Strong measurable projects;Clean structure;Certifications",
+      "common_mistakes": "",
+      "hiring_domains": [
+        "Data Engineering",
+        "Cloud & DevOps",
+        "FinTech"
+      ],
+      "competitive_domains": [
+        "Full Stack",
+        "Cybersecurity"
+      ],
+      "best_learning_companies": "",
+      "market_opinion": "",
+      "under_supplied_skills": []
+    },
+
+    {
+      "id": 30,
+      "timestamp": "2026/02/24 2:15:00 PM UTC+0",
+      "level": "Senior",
+      "company_type": "Big Tech",
+      "country": "USA",
+      "years_experience": 12,
+      "programming_language": "Python",
+      "programming_languages": [
+        "Python",
+        "Go",
+        "Rust"
+      ],
+      "technical_skills": [
+        "Data Structures & Algorithms",
+        "System Design",
+        "Cloud (AWS, Azure, GCP)",
+        "AI / Machine Learning",
+        "Backend Development"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Linux"
+      ],
+      "student_advice": "Focus on fundamentals and system design. AI tools are changing how we code, but architecture skills remain critical.",
+      "job_market_2026": "Competitive for juniors, strong for seniors",
+      "recruiters_prioritize": "Projects;System Design skills;Communication skills",
+      "cv_standout": "Strong measurable projects;System design experience;Open-source contributions",
+      "common_mistakes": "Relying too much on AI without understanding the underlying code",
+      "hiring_domains": [
+        "AI / Machine Learning",
+        "Cloud & DevOps",
+        "Backend Development"
+      ],
+      "competitive_domains": [
+        "AI / ML",
+        "Backend Development",
+        "DevOps"
+      ],
+      "best_learning_companies": "Big tech companies;Startups",
+      "market_opinion": "Competitive for juniors, strong for seniors",
+      "under_supplied_skills": [
+        "System Design",
+        "Distributed Systems"
+      ]
+    },
+    {
+      "id": 31,
+      "timestamp": "2026/02/24 3:30:00 PM UTC+0",
+      "level": "Junior",
+      "company_type": "Startup",
+      "country": "Germany",
+      "years_experience": 1,
+      "programming_language": "Python",
+      "programming_languages": [
+        "Python",
+        "JavaScript / TypeScript"
+      ],
+      "technical_skills": [
+        "AI / Machine Learning",
+        "Data Engineering",
+        "Backend Development"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Jira",
+        "Testing frameworks"
+      ],
+      "student_advice": "Learn German if you want to stay, English if you want to work internationally. Build a portfolio on GitHub.",
+      "job_market_2026": "Stable but competitive",
+      "recruiters_prioritize": "Internship experience;Projects;Language skills",
+      "cv_standout": "Internship experience;GitHub portfolio;Clean structure",
+      "common_mistakes": "Not learning German for local companies",
+      "hiring_domains": [
+        "AI / Machine Learning",
+        "Mobility Tech",
+        "Industry 4.0"
+      ],
+      "competitive_domains": [
+        "AI / ML",
+        "Backend Development"
+      ],
+      "best_learning_companies": "Startups;Mittelstand companies",
+      "market_opinion": "Stable but competitive",
+      "under_supplied_skills": [
+        "German language + tech combination"
+      ]
+    },
+    {
+      "id": 32,
+      "timestamp": "2026/02/24 4:45:00 PM UTC+0",
+      "level": "Mid-level",
+      "company_type": "Bank",
+      "country": "France",
+      "years_experience": 5,
+      "programming_language": "Java",
+      "programming_languages": [
+        "Java",
+        "Kotlin",
+        "SQL"
+      ],
+      "technical_skills": [
+        "System Design",
+        "Cloud (AWS, Azure, GCP)",
+        "Cybersecurity",
+        "Backend Development"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "CI/CD",
+        "Jira",
+        "Testing frameworks"
+      ],
+      "student_advice": "Les banques recherchent la stabilité. Apprenez Java et la sécurité, pas seulement les dernières modes.",
+      "job_market_2026": "Stable for experienced",
+      "recruiters_prioritize": "Degree;Certifications;Communication skills",
+      "cv_standout": "Certifications;Clean structure;Internship experience",
+      "common_mistakes": "Négliger la sécurité dans le code",
+      "hiring_domains": [
+        "Cybersecurity",
+        "FinTech",
+        "Backend Development"
+      ],
+      "competitive_domains": [
+        "Backend Development",
+        "Cybersecurity"
+      ],
+      "best_learning_companies": "Consulting firms;Big tech companies",
+      "market_opinion": "Stable for experienced",
+      "under_supplied_skills": [
+        "Sécurité bancaire",
+        "Conformité réglementaire"
+      ]
+    },
+    {
+      "id": 33,
+      "timestamp": "2026/02/24 5:20:00 PM UTC+0",
+      "level": "Senior",
+      "company_type": "Consulting firm",
+      "country": "Germany",
+      "years_experience": 9,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Python",
+        "Java"
+      ],
+      "technical_skills": [
+        "Full Stack",
+        "Cloud (AWS, Azure, GCP)",
+        "DevOps",
+        "System Design"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Linux"
+      ],
+      "student_advice": "Learn to communicate with clients. Technical skills get you hired, soft skills get you promoted.",
+      "job_market_2026": "Strong for consultants",
+      "recruiters_prioritize": "Communication skills;Projects;Certifications",
+      "cv_standout": "Strong measurable projects;Client testimonials;Certifications",
+      "common_mistakes": "Focusing only on tech, ignoring business value",
+      "hiring_domains": [
+        "Cloud & DevOps",
+        "Digital Transformation",
+        "Web Development"
+      ],
+      "competitive_domains": [
+        "Full Stack",
+        "DevOps",
+        "Cloud"
+      ],
+      "best_learning_companies": "Consulting firms;Big tech companies",
+      "market_opinion": "Strong for consultants",
+      "under_supplied_skills": [
+        "Business analysis",
+        "Technical consulting"
+      ]
+    },
+    {
+      "id": 34,
+      "timestamp": "2026/02/24 6:00:00 PM UTC+0",
+      "level": "Junior",
+      "company_type": "Mid-size company",
+      "country": "USA",
+      "years_experience": 2,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Python",
+        "C#"
+      ],
+      "technical_skills": [
+        "Full Stack",
+        "Cloud (AWS, Azure, GCP)",
+        "DevOps"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "CI/CD",
+        "Postman",
+        "Testing frameworks"
+      ],
+      "student_advice": "Network aggressively. Most jobs come from referrals, not cold applications.",
+      "job_market_2026": "Competitive but opportunities exist",
+      "recruiters_prioritize": "Projects;Internship experience;Communication skills",
+      "cv_standout": "Strong measurable projects;GitHub portfolio;Clean structure",
+      "common_mistakes": "Not leveraging alumni networks",
+      "hiring_domains": [
+        "Web Development",
+        "SaaS / B2B Platforms",
+        "E-commerce"
+      ],
+      "competitive_domains": [
+        "Full Stack",
+        "Frontend Development"
+      ],
+      "best_learning_companies": "Startups;Mid-size companies",
+      "market_opinion": "Competitive but opportunities exist",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 35,
+      "timestamp": "2026/02/24 6:30:00 PM UTC+0",
+      "level": "Senior",
+      "company_type": "Startup",
+      "country": "France",
+      "years_experience": 7,
+      "programming_language": "Python",
+      "programming_languages": [
+        "Python",
+        "JavaScript / TypeScript",
+        "SQL"
+      ],
+      "technical_skills": [
+        "AI / Machine Learning",
+        "Data Engineering",
+        "Cloud (AWS, Azure, GCP)"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Linux",
+        "Jira",
+        "Testing frameworks"
+      ],
+      "student_advice": "L'IA est un outil, pas une fin en soi. Comprenez les maths derrière les modèles.",
+      "job_market_2026": "En croissance",
+      "recruiters_prioritize": "Projects;Certifications;Internship experience",
+      "cv_standout": "Strong measurable projects;Kaggle competitions;GitHub portfolio",
+      "common_mistakes": "Copier des notebooks sans comprendre",
+      "hiring_domains": [
+        "AI / Machine Learning",
+        "Data Engineering",
+        "SaaS / B2B Platforms"
+      ],
+      "competitive_domains": [
+        "AI / ML",
+        "Data Science"
+      ],
+      "best_learning_companies": "Startups;Big tech companies",
+      "market_opinion": "En croissance",
+      "under_supplied_skills": [
+        "MLOps",
+        "Data engineering"
+      ]
+    },
+    {
+      "id": 36,
+      "timestamp": "2026/02/24 7:15:00 PM UTC+0",
+      "level": "Mid-level",
+      "company_type": "Automotive",
+      "country": "Germany",
+      "years_experience": 6,
+      "programming_language": "C++",
+      "programming_languages": [
+        "C++",
+        "Python",
+        "Rust"
+      ],
+      "technical_skills": [
+        "Embedded Systems",
+        "System Design",
+        "AI / Machine Learning",
+        "Cybersecurity"
+      ],
+      "tools_students": [
+        "Git",
+        "Linux",
+        "Testing frameworks",
+        "CI/CD"
+      ],
+      "student_advice": "Embedded systems are not going away. Learn C++ properly and understand hardware constraints.",
+      "job_market_2026": "Strong for embedded",
+      "recruiters_prioritize": "Degree;Projects;Internship experience",
+      "cv_standout": "Strong measurable projects;Internship experience;Clean structure",
+      "common_mistakes": "Ignoring safety standards (ISO 26262)",
+      "hiring_domains": [
+        "Automotive",
+        "Embedded Systems",
+        "Mobility Tech"
+      ],
+      "competitive_domains": [
+        "Embedded Systems",
+        "Cybersecurity"
+      ],
+      "best_learning_companies": "Big tech companies;Automotive companies",
+      "market_opinion": "Strong for embedded",
+      "under_supplied_skills": [
+        "C++ experts",
+        "Safety-critical systems"
+      ]
+    },
+    {
+      "id": 37,
+      "timestamp": "2026/02/24 7:50:00 PM UTC+0",
+      "level": "Junior",
+      "company_type": "Consulting firm",
+      "country": "Morocco",
+      "years_experience": 1,
+      "programming_language": "Java",
+      "programming_languages": [
+        "Java",
+        "JavaScript / TypeScript",
+        "SQL"
+      ],
+      "technical_skills": [
+        "Backend Development",
+        "Full Stack",
+        "Cloud (AWS, Azure, GCP)"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Postman",
+        "Jira"
+      ],
+      "student_advice": "Les cabinets de conseil recrutent beaucoup. Acceptez la première expérience même si le salaire n'est pas idéal.",
+      "job_market_2026": "Opportunités en consulting",
+      "recruiters_prioritize": "Degree;Communication skills;Flexibility",
+      "cv_standout": "Clean structure;Internship experience;Certifications",
+      "common_mistakes": "Être trop exigeant sur le salaire en sortie d'école",
+      "hiring_domains": [
+        "Web Development",
+        "Cloud & DevOps",
+        "Backend Development"
+      ],
+      "competitive_domains": [
+        "Backend Development",
+        "Full Stack"
+      ],
+      "best_learning_companies": "Consulting firms;Startups",
+      "market_opinion": "Opportunités en consulting",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 38,
+      "timestamp": "2026/02/24 8:30:00 PM UTC+0",
+      "level": "Senior",
+      "company_type": "Big Tech",
+      "country": "USA",
+      "years_experience": 15,
+      "programming_language": "Go",
+      "programming_languages": [
+        "Go",
+        "Python",
+        "Java",
+        "Rust"
+      ],
+      "technical_skills": [
+        "System Design",
+        "Cloud (AWS, Azure, GCP)",
+        "DevOps",
+        "Distributed Systems"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Kubernetes",
+        "Linux",
+        "CI/CD"
+      ],
+      "student_advice": "Learn distributed systems. Monoliths are dying, microservices are here to stay.",
+      "job_market_2026": "Strong for senior engineers",
+      "recruiters_prioritize": "System Design skills;Projects;Communication skills",
+      "cv_standout": "Strong measurable projects;System design experience;Open-source contributions",
+      "common_mistakes": "Not understanding scalability",
+      "hiring_domains": [
+        "Cloud & DevOps",
+        "Backend Development",
+        "SaaS / B2B Platforms"
+      ],
+      "competitive_domains": [
+        "Backend Development",
+        "DevOps"
+      ],
+      "best_learning_companies": "Big tech companies;Startups",
+      "market_opinion": "Strong for senior engineers",
+      "under_supplied_skills": [
+        "Distributed Systems",
+        "Scalability"
+      ]
+    },
+    {
+      "id": 39,
+      "timestamp": "2026/02/24 9:00:00 PM UTC+0",
+      "level": "Mid-level",
+      "company_type": "E-commerce",
+      "country": "France",
+      "years_experience": 4,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Python",
+        "PHP"
+      ],
+      "technical_skills": [
+        "Full Stack",
+        "DevOps",
+        "Cloud (AWS, Azure, GCP)",
+        "System Design"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "CI/CD",
+        "Jira",
+        "Postman"
+      ],
+      "student_advice": "L'e-commerce demande de la rapidité. Apprenez à livrer vite sans casser la production.",
+      "job_market_2026": "Stable",
+      "recruiters_prioritize": "Projects;Communication skills;Internship experience",
+      "cv_standout": "Strong measurable projects;Clean structure;GitHub portfolio",
+      "common_mistakes": "Négliger les tests",
+      "hiring_domains": [
+        "E-commerce",
+        "Web Development",
+        "SaaS / B2B Platforms"
+      ],
+      "competitive_domains": [
+        "Full Stack",
+        "Frontend Development"
+      ],
+      "best_learning_companies": "Startups;E-commerce companies",
+      "market_opinion": "Stable",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 40,
+      "timestamp": "2026/02/24 9:30:00 PM UTC+0",
+      "level": "Junior",
+      "company_type": "Big Tech",
+      "country": "Germany",
+      "years_experience": 1,
+      "programming_language": "Java",
+      "programming_languages": [
+        "Java",
+        "Kotlin",
+        "SQL"
+      ],
+      "technical_skills": [
+        "Backend Development",
+        "Cloud (AWS, Azure, GCP)",
+        "Data Structures & Algorithms"
+      ],
+      "tools_students": [
+        "Git",
+        "Jira",
+        "Postman",
+        "Testing frameworks"
+      ],
+      "student_advice": "German tech companies value LeetCode style interviews now. Practice algorithms daily.",
+      "job_market_2026": "Competitive",
+      "recruiters_prioritize": "Degree;Internship experience;Communication skills",
+      "cv_standout": "Internship experience;Clean structure;Certifications",
+      "common_mistakes": "Not preparing for behavioral questions",
+      "hiring_domains": [
+        "Backend Development",
+        "FinTech",
+        "Mobility Tech"
+      ],
+      "competitive_domains": [
+        "Backend Development"
+      ],
+      "best_learning_companies": "Big tech companies;Consulting firms",
+      "market_opinion": "Competitive",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 41,
+      "timestamp": "2026/02/24 10:00:00 PM UTC+0",
+      "level": "Senior",
+      "company_type": "Cybersecurity firm",
+      "country": "USA",
+      "years_experience": 10,
+      "programming_language": "Python",
+      "programming_languages": [
+        "Python",
+        "C",
+        "Rust",
+        "Bash"
+      ],
+      "technical_skills": [
+        "Cybersecurity",
+        "System Design",
+        "Cloud (AWS, Azure, GCP)",
+        "DevOps"
+      ],
+      "tools_students": [
+        "Git",
+        "Linux",
+        "Docker",
+        "Testing frameworks",
+        "CI/CD"
+      ],
+      "student_advice": "Security is not just about tools. Understand how systems are built to know how to break them.",
+      "job_market_2026": "Very strong",
+      "recruiters_prioritize": "Certifications;Projects;Communication skills",
+      "cv_standout": "Certifications;Open-source contributions;Bug bounties",
+      "common_mistakes": "Only theoretical knowledge, no practical hacking experience",
+      "hiring_domains": [
+        "Cybersecurity",
+        "Cloud & DevOps",
+        "FinTech"
+      ],
+      "competitive_domains": [
+        "Cybersecurity",
+        "DevOps"
+      ],
+      "best_learning_companies": "Cybersecurity firms;Big tech companies",
+      "market_opinion": "Very strong",
+      "under_supplied_skills": [
+        "Cloud security",
+        "AppSec"
+      ]
+    },
+    {
+      "id": 42,
+      "timestamp": "2026/02/24 10:30:00 PM UTC+0",
+      "level": "Mid-level",
+      "company_type": "Startup",
+      "country": "France",
+      "years_experience": 3,
+      "programming_language": "Python",
+      "programming_languages": [
+        "Python",
+        "JavaScript / TypeScript",
+        "SQL"
+      ],
+      "technical_skills": [
+        "Data Engineering",
+        "AI / Machine Learning",
+        "Cloud (AWS, Azure, GCP)"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Linux",
+        "Jira",
+        "Testing frameworks"
+      ],
+      "student_advice": "Les startups cherchent des profils polyvalents. Sachez faire du front, du back et de la data.",
+      "job_market_2026": "En croissance pour les data engineers",
+      "recruiters_prioritize": "Projects;GitHub portfolio;Internship experience",
+      "cv_standout": "Strong measurable projects;GitHub portfolio;Kaggle competitions",
+      "common_mistakes": "Négliger la qualité des données",
+      "hiring_domains": [
+        "Data Engineering",
+        "AI / Machine Learning",
+        "SaaS / B2B Platforms"
+      ],
+      "competitive_domains": [
+        "Data Science",
+        "AI / ML"
+      ],
+      "best_learning_companies": "Startups;Big tech companies",
+      "market_opinion": "En croissance pour les data engineers",
+      "under_supplied_skills": [
+        "Data pipeline tools (Airflow, Spark)"
+      ]
+    },
+    {
+      "id": 43,
+      "timestamp": "2026/02/24 11:00:00 PM UTC+0",
+      "level": "Junior",
+      "company_type": "Bank",
+      "country": "Germany",
+      "years_experience": 2,
+      "programming_language": "Java",
+      "programming_languages": [
+        "Java",
+        "SQL",
+        "Kotlin"
+      ],
+      "technical_skills": [
+        "Backend Development",
+        "Cybersecurity",
+        "Cloud (AWS, Azure, GCP)"
+      ],
+      "tools_students": [
+        "Git",
+        "Jira",
+        "Postman",
+        "Testing frameworks"
+      ],
+      "student_advice": "German banks value stability and security. Learn about financial regulations.",
+      "job_market_2026": "Stable",
+      "recruiters_prioritize": "Degree;Certifications;Communication skills",
+      "cv_standout": "Certifications;Clean structure;Internship experience",
+      "common_mistakes": "Not understanding compliance (BaFin, GDPR)",
+      "hiring_domains": [
+        "FinTech",
+        "Cybersecurity",
+        "Backend Development"
+      ],
+      "competitive_domains": [
+        "Backend Development",
+        "Cybersecurity"
+      ],
+      "best_learning_companies": "Banks;Consulting firms",
+      "market_opinion": "Stable",
+      "under_supplied_skills": [
+        "Banking domain knowledge"
+      ]
+    },
+    {
+      "id": 44,
+      "timestamp": "2026/02/24 11:30:00 PM UTC+0",
+      "level": "Senior",
+      "company_type": "Consulting firm",
+      "country": "USA",
+      "years_experience": 12,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Python",
+        "Java",
+        "C#"
+      ],
+      "technical_skills": [
+        "Full Stack",
+        "Cloud (AWS, Azure, GCP)",
+        "System Design",
+        "DevOps"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Jira"
+      ],
+      "student_advice": "Consulting is about solving business problems, not writing perfect code. Learn to listen to clients.",
+      "job_market_2026": "Strong",
+      "recruiters_prioritize": "Communication skills;Projects;Certifications",
+      "cv_standout": "Strong measurable projects;Client success stories;Certifications",
+      "common_mistakes": "Over-engineering solutions",
+      "hiring_domains": [
+        "Cloud & DevOps",
+        "Digital Transformation",
+        "SaaS / B2B Platforms"
+      ],
+      "competitive_domains": [
+        "Full Stack",
+        "DevOps"
+      ],
+      "best_learning_companies": "Consulting firms;Big tech companies",
+      "market_opinion": "Strong",
+      "under_supplied_skills": [
+        "Cloud architecture",
+        "Technical sales"
+      ]
+    },
+    {
+      "id": 45,
+      "timestamp": "2026/02/25 9:00:00 AM UTC+0",
+      "level": "Mid-level",
+      "company_type": "Government",
+      "country": "France",
+      "years_experience": 5,
+      "programming_language": "Java",
+      "programming_languages": [
+        "Java",
+        "SQL",
+        "JavaScript / TypeScript"
+      ],
+      "technical_skills": [
+        "Backend Development",
+        "Cybersecurity",
+        "Cloud (AWS, Azure, GCP)"
+      ],
+      "tools_students": [
+        "Git",
+        "Jira",
+        "Postman",
+        "Testing frameworks"
+      ],
+      "student_advice": "L'administration recherche des profils sérieux et stables. La sécurité est primordiale.",
+      "job_market_2026": "Stable",
+      "recruiters_prioritize": "Degree;Certifications;Communication skills",
+      "cv_standout": "Clean structure;Certifications;Internship experience",
+      "common_mistakes": "Négliger les procédures",
+      "hiring_domains": [
+        "Cybersecurity",
+        "Web Development",
+        "Data Engineering"
+      ],
+      "competitive_domains": [
+        "Cybersecurity",
+        "Backend Development"
+      ],
+      "best_learning_companies": "Government;Consulting firms",
+      "market_opinion": "Stable",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 46,
+      "timestamp": "2026/02/25 9:30:00 AM UTC+0",
+      "level": "Junior",
+      "company_type": "Automotive",
+      "country": "Germany",
+      "years_experience": 1,
+      "programming_language": "C++",
+      "programming_languages": [
+        "C++",
+        "Python",
+        "MATLAB"
+      ],
+      "technical_skills": [
+        "Embedded Systems",
+        "AI / Machine Learning",
+        "System Design"
+      ],
+      "tools_students": [
+        "Git",
+        "Linux",
+        "Testing frameworks",
+        "Jira"
+      ],
+      "student_advice": "German automotive industry needs C++ experts. Learn the language deeply, not just syntax.",
+      "job_market_2026": "Strong for embedded",
+      "recruiters_prioritize": "Degree;Internship experience;Projects",
+      "cv_standout": "Internship experience;Strong measurable projects;Clean structure",
+      "common_mistakes": "Not understanding real-time systems",
+      "hiring_domains": [
+        "Automotive",
+        "Embedded Systems",
+        "Mobility Tech"
+      ],
+      "competitive_domains": [
+        "Embedded Systems"
+      ],
+      "best_learning_companies": "Automotive companies;Big tech companies",
+      "market_opinion": "Strong for embedded",
+      "under_supplied_skills": [
+        "AUTOSAR",
+        "Functional safety"
+      ]
+    },
+    {
+      "id": 47,
+      "timestamp": "2026/02/25 10:00:00 AM UTC+0",
+      "level": "Senior",
+      "company_type": "FinTech",
+      "country": "USA",
+      "years_experience": 9,
+      "programming_language": "Java",
+      "programming_languages": [
+        "Java",
+        "Kotlin",
+        "Python",
+        "SQL"
+      ],
+      "technical_skills": [
+        "System Design",
+        "Cloud (AWS, Azure, GCP)",
+        "Cybersecurity",
+        "Backend Development"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Testing frameworks"
+      ],
+      "student_advice": "FinTech is about correctness and speed. Learn distributed systems and transaction processing.",
+      "job_market_2026": "Very strong",
+      "recruiters_prioritize": "System Design skills;Projects;Communication skills",
+      "cv_standout": "Strong measurable projects;System design experience;Certifications",
+      "common_mistakes": "Not understanding ACID vs BASE",
+      "hiring_domains": [
+        "FinTech",
+        "Backend Development",
+        "Cybersecurity"
+      ],
+      "competitive_domains": [
+        "Backend Development",
+        "Cybersecurity"
+      ],
+      "best_learning_companies": "FinTech startups;Big tech companies;Banks",
+      "market_opinion": "Very strong",
+      "under_supplied_skills": [
+        "High-frequency trading systems",
+        "Blockchain"
+      ]
+    },
+    {
+      "id": 48,
+      "timestamp": "2026/02/25 10:30:00 AM UTC+0",
+      "level": "Mid-level",
+      "company_type": "Startup",
+      "country": "Morocco",
+      "years_experience": 3,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Python",
+        "PHP"
+      ],
+      "technical_skills": [
+        "Full Stack",
+        "Mobile Development",
+        "Cloud (AWS, Azure, GCP)"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Postman",
+        "Jira",
+        "Testing frameworks"
+      ],
+      "student_advice": "Les startups marocaines cherchent des profils full stack. Sachez tout faire un peu.",
+      "job_market_2026": "En croissance",
+      "recruiters_prioritize": "Projects;GitHub portfolio;Communication skills",
+      "cv_standout": "Strong measurable projects;GitHub portfolio;Internship experience",
+      "common_mistakes": "Ne pas maîtriser l'anglais",
+      "hiring_domains": [
+        "Web Development",
+        "Mobile Development",
+        "SaaS / B2B Platforms"
+      ],
+      "competitive_domains": [
+        "Full Stack",
+        "Mobile"
+      ],
+      "best_learning_companies": "Startups;Freelance/contracting",
+      "market_opinion": "En croissance",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 49,
+      "timestamp": "2026/02/25 11:00:00 AM UTC+0",
+      "level": "Junior",
+      "company_type": "Mid-size company",
+      "country": "USA",
+      "years_experience": 1,
+      "programming_language": "Python",
+      "programming_languages": [
+        "Python",
+        "SQL",
+        "JavaScript / TypeScript"
+      ],
+      "technical_skills": [
+        "Data Engineering",
+        "AI / Machine Learning",
+        "Cloud (AWS, Azure, GCP)"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Linux",
+        "Jira",
+        "Testing frameworks"
+      ],
+      "student_advice": "Data engineering is in high demand. Learn Spark, Airflow, and modern data stacks.",
+      "job_market_2026": "Strong for data engineers",
+      "recruiters_prioritize": "Projects;Internship experience;GitHub portfolio",
+      "cv_standout": "Strong measurable projects;GitHub portfolio;Internship experience",
+      "common_mistakes": "Not understanding data modeling",
+      "hiring_domains": [
+        "Data Engineering",
+        "AI / Machine Learning",
+        "SaaS / B2B Platforms"
+      ],
+      "competitive_domains": [
+        "Data Science",
+        "AI / ML"
+      ],
+      "best_learning_companies": "Mid-size companies;Startups",
+      "market_opinion": "Strong for data engineers",
+      "under_supplied_skills": [
+        "Spark",
+        "Airflow",
+        "dbt"
+      ]
+    },
+    {
+      "id": 50,
+      "timestamp": "2026/02/25 11:30:00 AM UTC+0",
+      "level": "Senior",
+      "company_type": "Bank",
+      "country": "France",
+      "years_experience": 11,
+      "programming_language": "C#",
+      "programming_languages": [
+        "C#",
+        "SQL",
+        "Python"
+      ],
+      "technical_skills": [
+        "Backend Development",
+        "System Design",
+        "Cybersecurity",
+        "Cloud (AWS, Azure, GCP)"
+      ],
+      "tools_students": [
+        "Git",
+        "Jira",
+        "Testing frameworks",
+        "Postman"
+      ],
+      "student_advice": "Les banques ont des systèmes legacy. Apprenez à maintenir et faire évoluer du code ancien.",
+      "job_market_2026": "Stable",
+      "recruiters_prioritize": "Degree;Certifications;Communication skills",
+      "cv_standout": "Certifications;Clean structure;Internship experience",
+      "common_mistakes": "Vouloir tout réécrire",
+      "hiring_domains": [
+        "FinTech",
+        "Cybersecurity",
+        "Backend Development"
+      ],
+      "competitive_domains": [
+        "Backend Development",
+        "Cybersecurity"
+      ],
+      "best_learning_companies": "Banks;Consulting firms",
+      "market_opinion": "Stable",
+      "under_supplied_skills": [
+        "Mainframe",
+        "COBOL"
+      ]
+    },
+    {
+      "id": 51,
+      "timestamp": "2026/02/25 12:00:00 PM UTC+0",
+      "level": "Mid-level",
+      "company_type": "Big Tech",
+      "country": "Germany",
+      "years_experience": 5,
+      "programming_language": "Go",
+      "programming_languages": [
+        "Go",
+        "Python",
+        "Java"
+      ],
+      "technical_skills": [
+        "Cloud (AWS, Azure, GCP)",
+        "DevOps",
+        "System Design",
+        "Distributed Systems"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Linux"
+      ],
+      "student_advice": "Cloud native is the future. Learn Kubernetes deeply, not just how to use it, but how it works.",
+      "job_market_2026": "Strong for cloud engineers",
+      "recruiters_prioritize": "Projects;Certifications;Communication skills",
+      "cv_standout": "Strong measurable projects;Certifications (CKA, AWS);Open-source contributions",
+      "common_mistakes": "Only knowing one cloud provider",
+      "hiring_domains": [
+        "Cloud & DevOps",
+        "SaaS / B2B Platforms",
+        "Backend Development"
+      ],
+      "competitive_domains": [
+        "DevOps",
+        "Cloud"
+      ],
+      "best_learning_companies": "Big tech companies;Startups",
+      "market_opinion": "Strong for cloud engineers",
+      "under_supplied_skills": [
+        "Kubernetes operators",
+        "Service mesh"
+      ]
+    },
+    {
+      "id": 52,
+      "timestamp": "2026/02/25 12:30:00 PM UTC+0",
+      "level": "Junior",
+      "company_type": "Consulting firm",
+      "country": "USA",
+      "years_experience": 1,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Python",
+        "Java"
+      ],
+      "technical_skills": [
+        "Full Stack",
+        "Cloud (AWS, Azure, GCP)",
+        "DevOps"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "CI/CD",
+        "Jira",
+        "Postman"
+      ],
+      "student_advice": "Consulting firms hire juniors in batches. Apply early, network with recruiters.",
+      "job_market_2026": "Competitive",
+      "recruiters_prioritize": "Degree;Communication skills;Internship experience",
+      "cv_standout": "Internship experience;Clean structure;Certifications",
+      "common_mistakes": "Not practicing case interviews",
+      "hiring_domains": [
+        "Web Development",
+        "Cloud & DevOps",
+        "Digital Transformation"
+      ],
+      "competitive_domains": [
+        "Full Stack",
+        "Frontend Development"
+      ],
+      "best_learning_companies": "Consulting firms;Startups",
+      "market_opinion": "Competitive",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 53,
+      "timestamp": "2026/02/25 1:00:00 PM UTC+0",
+      "level": "Senior",
+      "company_type": "Startup",
+      "country": "Germany",
+      "years_experience": 8,
+      "programming_language": "Python",
+      "programming_languages": [
+        "Python",
+        "JavaScript / TypeScript",
+        "SQL"
+      ],
+      "technical_skills": [
+        "AI / Machine Learning",
+        "Data Engineering",
+        "Cloud (AWS, Azure, GCP)",
+        "System Design"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Linux",
+        "Jira",
+        "Testing frameworks"
+      ],
+      "student_advice": "AI is transforming everything. Learn the math, not just the libraries.",
+      "job_market_2026": "Very strong for AI",
+      "recruiters_prioritize": "Projects;GitHub portfolio;Communication skills",
+      "cv_standout": "Strong measurable projects;Kaggle competitions;Open-source contributions",
+      "common_mistakes": "Not understanding the business problem",
+      "hiring_domains": [
+        "AI / Machine Learning",
+        "Data Engineering",
+        "SaaS / B2B Platforms"
+      ],
+      "competitive_domains": [
+        "AI / ML",
+        "Data Science"
+      ],
+      "best_learning_companies": "Startups;Big tech companies",
+      "market_opinion": "Very strong for AI",
+      "under_supplied_skills": [
+        "LLM fine-tuning",
+        "RAG systems"
+      ]
+    },
+    {
+      "id": 54,
+      "timestamp": "2026/02/25 1:30:00 PM UTC+0",
+      "level": "Mid-level",
+      "company_type": "Government",
+      "country": "Morocco",
+      "years_experience": 5,
+      "programming_language": "PHP",
+      "programming_languages": [
+        "PHP",
+        "JavaScript / TypeScript",
+        "SQL"
+      ],
+      "technical_skills": [
+        "Full Stack",
+        "Web Development",
+        "Cybersecurity"
+      ],
+      "tools_students": [
+        "Git",
+        "Jira",
+        "Postman",
+        "Testing frameworks"
+      ],
+      "student_advice": "L'administration marocaine utilise beaucoup de PHP. C'est stable et ça recrute.",
+      "job_market_2026": "Stable",
+      "recruiters_prioritize": "Degree;Communication skills;Internship experience",
+      "cv_standout": "Clean structure;Internship experience;Certifications",
+      "common_mistakes": "Négliger la sécurité",
+      "hiring_domains": [
+        "Web Development",
+        "Cybersecurity"
+      ],
+      "competitive_domains": [
+        "Full Stack",
+        "Web Development"
+      ],
+      "best_learning_companies": "Government;Consulting firms",
+      "market_opinion": "Stable",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 55,
+      "timestamp": "2026/02/25 2:00:00 PM UTC+0",
+      "level": "Junior",
+      "company_type": "FinTech",
+      "country": "USA",
+      "years_experience": 2,
+      "programming_language": "Java",
+      "programming_languages": [
+        "Java",
+        "SQL",
+        "Python"
+      ],
+      "technical_skills": [
+        "Backend Development",
+        "Cloud (AWS, Azure, GCP)",
+        "System Design"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Postman",
+        "Testing frameworks",
+        "Jira"
+      ],
+      "student_advice": "FinTech pays well but expects excellence. Master LeetCode and system design.",
+      "job_market_2026": "Competitive but well-paid",
+      "recruiters_prioritize": "Degree;Projects;Internship experience",
+      "cv_standout": "Strong measurable projects;Internship experience;Clean structure",
+      "common_mistakes": "Not understanding financial concepts",
+      "hiring_domains": [
+        "FinTech",
+        "Backend Development",
+        "Data Engineering"
+      ],
+      "competitive_domains": [
+        "Backend Development"
+      ],
+      "best_learning_companies": "FinTech startups;Big tech companies",
+      "market_opinion": "Competitive but well-paid",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 56,
+      "timestamp": "2026/02/25 2:30:00 PM UTC+0",
+      "level": "Senior",
+      "company_type": "Consulting firm",
+      "country": "France",
+      "years_experience": 10,
+      "programming_language": "Java",
+      "programming_languages": [
+        "Java",
+        "Kotlin",
+        "SQL",
+        "JavaScript / TypeScript"
+      ],
+      "technical_skills": [
+        "Full Stack",
+        "Cloud (AWS, Azure, GCP)",
+        "System Design",
+        "DevOps"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Jira"
+      ],
+      "student_advice": "Le consulting en France est très dynamique. Apprenez à pitcher vos solutions.",
+      "job_market_2026": "Fort",
+      "recruiters_prioritize": "Communication skills;Projects;Certifications",
+      "cv_standout": "Strong measurable projects;Client references;Certifications",
+      "common_mistakes": "Être trop technique, pas assez business",
+      "hiring_domains": [
+        "Cloud & DevOps",
+        "Digital Transformation",
+        "FinTech"
+      ],
+      "competitive_domains": [
+        "Full Stack",
+        "DevOps"
+      ],
+      "best_learning_companies": "Consulting firms;Big tech companies",
+      "market_opinion": "Fort",
+      "under_supplied_skills": [
+        "Architecture cloud",
+        "DevOps avancé"
+      ]
+    },
+    {
+      "id": 57,
+      "timestamp": "2026/02/25 3:00:00 PM UTC+0",
+      "level": "Mid-level",
+      "company_type": "Automotive",
+      "country": "Germany",
+      "years_experience": 6,
+      "programming_language": "Python",
+      "programming_languages": [
+        "Python",
+        "C++",
+        "SQL"
+      ],
+      "technical_skills": [
+        "AI / Machine Learning",
+        "Data Engineering",
+        "Embedded Systems"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Linux",
+        "Jira",
+        "Testing frameworks"
+      ],
+      "student_advice": "Autonomous driving needs AI and embedded experts. Combine both for the best opportunities.",
+      "job_market_2026": "Strong",
+      "recruiters_prioritize": "Projects;Internship experience;Degree",
+      "cv_standout": "Strong measurable projects;Internship experience;GitHub portfolio",
+      "common_mistakes": "Not understanding real-time constraints",
+      "hiring_domains": [
+        "Automotive",
+        "AI / Machine Learning",
+        "Embedded Systems"
+      ],
+      "competitive_domains": [
+        "AI / ML",
+        "Embedded Systems"
+      ],
+      "best_learning_companies": "Automotive companies;Big tech companies",
+      "market_opinion": "Strong",
+      "under_supplied_skills": [
+        "Sensor fusion",
+        "Computer vision"
+      ]
+    },
+    {
+      "id": 58,
+      "timestamp": "2026/02/25 3:30:00 PM UTC+0",
+      "level": "Junior",
+      "company_type": "Startup",
+      "country": "USA",
+      "years_experience": 1,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Python",
+        "SQL"
+      ],
+      "technical_skills": [
+        "Full Stack",
+        "Cloud (AWS, Azure, GCP)",
+        "Mobile Development"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Postman",
+        "Jira",
+        "Testing frameworks"
+      ],
+      "student_advice": "Startups want T-shaped people: deep in one area, broad in others. Pick your deep area wisely.",
+      "job_market_2026": "Competitive",
+      "recruiters_prioritize": "Projects;GitHub portfolio;Communication skills",
+      "cv_standout": "Strong measurable projects;GitHub portfolio;Internship experience",
+      "common_mistakes": "Being a jack of all trades, master of none",
+      "hiring_domains": [
+        "Web Development",
+        "Mobile Development",
+        "SaaS / B2B Platforms"
+      ],
+      "competitive_domains": [
+        "Full Stack",
+        "Frontend Development"
+      ],
+      "best_learning_companies": "Startups;Mid-size companies",
+      "market_opinion": "Competitive",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 59,
+      "timestamp": "2026/02/25 4:00:00 PM UTC+0",
+      "level": "Senior",
+      "company_type": "Big Tech",
+      "country": "France",
+      "years_experience": 9,
+      "programming_language": "Python",
+      "programming_languages": [
+        "Python",
+        "Java",
+        "SQL"
+      ],
+      "technical_skills": [
+        "AI / Machine Learning",
+        "Data Engineering",
+        "System Design",
+        "Cloud (AWS, Azure, GCP)"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Kubernetes",
+        "Linux",
+        "Testing frameworks"
+      ],
+      "student_advice": "Les GAFAM en France recrutent. Préparez-vous aux entretiens techniques comme aux US.",
+      "job_market_2026": "Compétitif",
+      "recruiters_prioritize": "System Design skills;Projects;Communication skills",
+      "cv_standout": "Strong measurable projects;System design experience;Open-source contributions",
+      "common_mistakes": "Sous-estimer les entretiens comportementaux",
+      "hiring_domains": [
+        "AI / Machine Learning",
+        "Cloud & DevOps",
+        "Backend Development"
+      ],
+      "competitive_domains": [
+        "AI / ML",
+        "Backend Development"
+      ],
+      "best_learning_companies": "Big tech companies;Startups",
+      "market_opinion": "Compétitif",
+      "under_supplied_skills": [
+        "ML à grande échelle"
+      ]
+    },
+    {
+      "id": 60,
+      "timestamp": "2026/02/25 4:30:00 PM UTC+0",
+      "level": "Mid-level",
+      "company_type": "Bank",
+      "country": "USA",
+      "years_experience": 5,
+      "programming_language": "C#",
+      "programming_languages": [
+        "C#",
+        "SQL",
+        "Python"
+      ],
+      "technical_skills": [
+        "Backend Development",
+        "Cybersecurity",
+        "Cloud (AWS, Azure, GCP)",
+        "System Design"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "CI/CD",
+        "Jira",
+        "Testing frameworks"
+      ],
+      "student_advice": "US banks pay well but have high compliance standards. Learn about SOX, GDPR, and security.",
+      "job_market_2026": "Stable and well-paid",
+      "recruiters_prioritize": "Certifications;Degree;Communication skills",
+      "cv_standout": "Certifications;Clean structure;Internship experience",
+      "common_mistakes": "Ignoring compliance requirements",
+      "hiring_domains": [
+        "FinTech",
+        "Cybersecurity",
+        "Backend Development"
+      ],
+      "competitive_domains": [
+        "Backend Development",
+        "Cybersecurity"
+      ],
+      "best_learning_companies": "Banks;Consulting firms",
+      "market_opinion": "Stable and well-paid",
+      "under_supplied_skills": [
+        "Risk management",
+        "Compliance tech"
+      ]
+    },
+    {
+      "id": 61,
+      "timestamp": "2026/02/25 5:00:00 PM UTC+0",
+      "level": "Junior",
+      "company_type": "E-commerce",
+      "country": "Germany",
+      "years_experience": 1,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "PHP",
+        "SQL"
+      ],
+      "technical_skills": [
+        "Full Stack",
+        "Web Development",
+        "Cloud (AWS, Azure, GCP)"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Jira",
+        "Postman",
+        "Testing frameworks"
+      ],
+      "student_advice": "E-commerce in Germany is huge. Learn about performance optimization and SEO.",
+      "job_market_2026": "Stable",
+      "recruiters_prioritize": "Projects;Internship experience;Communication skills",
+      "cv_standout": "Strong measurable projects;GitHub portfolio;Clean structure",
+      "common_mistakes": "Ignoring mobile optimization",
+      "hiring_domains": [
+        "E-commerce",
+        "Web Development",
+        "SaaS / B2B Platforms"
+      ],
+      "competitive_domains": [
+        "Full Stack",
+        "Frontend Development"
+      ],
+      "best_learning_companies": "E-commerce companies;Startups",
+      "market_opinion": "Stable",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 62,
+      "timestamp": "2026/02/25 5:30:00 PM UTC+0",
+      "level": "Senior",
+      "company_type": "Cybersecurity firm",
+      "country": "France",
+      "years_experience": 8,
+      "programming_language": "Python",
+      "programming_languages": [
+        "Python",
+        "C",
+        "Bash",
+        "Rust"
+      ],
+      "technical_skills": [
+        "Cybersecurity",
+        "Cloud (AWS, Azure, GCP)",
+        "System Design",
+        "DevOps"
+      ],
+      "tools_students": [
+        "Git",
+        "Linux",
+        "Docker",
+        "Testing frameworks",
+        "CI/CD"
+      ],
+      "student_advice": "La cybersécurité est un domaine porteur. Apprenez à penser comme un attaquant.",
+      "job_market_2026": "Très fort",
+      "recruiters_prioritize": "Certifications;Projects;Communication skills",
+      "cv_standout": "Certifications;Open-source contributions;Bug bounties",
+      "common_mistakes": "Se concentrer uniquement sur les outils",
+      "hiring_domains": [
+        "Cybersecurity",
+        "Cloud & DevOps",
+        "FinTech"
+      ],
+      "competitive_domains": [
+        "Cybersecurity"
+      ],
+      "best_learning_companies": "Cybersecurity firms;Consulting firms",
+      "market_opinion": "Très fort",
+      "under_supplied_skills": [
+        "Reverse engineering",
+        "Cloud security"
+      ]
+    },
+    {
+      "id": 63,
+      "timestamp": "2026/02/25 6:00:00 PM UTC+0",
+      "level": "Mid-level",
+      "company_type": "Government",
+      "country": "USA",
+      "years_experience": 5,
+      "programming_language": "Java",
+      "programming_languages": [
+        "Java",
+        "Python",
+        "SQL"
+      ],
+      "technical_skills": [
+        "Backend Development",
+        "Cybersecurity",
+        "Cloud (AWS, Azure, GCP)"
+      ],
+      "tools_students": [
+        "Git",
+        "Jira",
+        "Postman",
+        "Testing frameworks",
+        "CI/CD"
+      ],
+      "student_advice": "US government contracts require US citizenship and clearance. Plan accordingly.",
+      "job_market_2026": "Stable for cleared candidates",
+      "recruiters_prioritize": "Degree;Certifications;Communication skills",
+      "cv_standout": "Clean structure;Certifications;Internship experience",
+      "common_mistakes": "Not understanding clearance requirements",
+      "hiring_domains": [
+        "Cybersecurity",
+        "Web Development",
+        "Data Engineering"
+      ],
+      "competitive_domains": [
+        "Backend Development",
+        "Cybersecurity"
+      ],
+      "best_learning_companies": "Government contractors;Consulting firms",
+      "market_opinion": "Stable for cleared candidates",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 64,
+      "timestamp": "2026/02/25 6:30:00 PM UTC+0",
+      "level": "Junior",
+      "company_type": "Consulting firm",
+      "country": "Morocco",
+      "years_experience": 1,
+      "programming_language": "JavaScript / TypeScript",
+      "programming_languages": [
+        "JavaScript / TypeScript",
+        "Python",
+        "SQL"
+      ],
+      "technical_skills": [
+        "Full Stack",
+        "Web Development",
+        "Cloud (AWS, Azure, GCP)"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Postman",
+        "Jira",
+        "Testing frameworks"
+      ],
+      "student_advice": "Les cabinets de conseil marocains sont une bonne porte d'entrée. Acceptez l'expérience.",
+      "job_market_2026": "Opportunités",
+      "recruiters_prioritize": "Degree;Communication skills;Internship experience",
+      "cv_standout": "Clean structure;Internship experience;Certifications",
+      "common_mistakes": "Refuser des missions moins prestigieuses",
+      "hiring_domains": [
+        "Web Development",
+        "Cloud & DevOps"
+      ],
+      "competitive_domains": [
+        "Full Stack"
+      ],
+      "best_learning_companies": "Consulting firms;Startups",
+      "market_opinion": "Opportunités",
+      "under_supplied_skills": []
+    },
+    {
+      "id": 65,
+      "timestamp": "2026/02/25 7:00:00 PM UTC+0",
+      "level": "Senior",
+      "company_type": "Big Tech",
+      "country": "Germany",
+      "years_experience": 10,
+      "programming_language": "Java",
+      "programming_languages": [
+        "Java",
+        "Kotlin",
+        "Scala",
+        "SQL"
+      ],
+      "technical_skills": [
+        "Backend Development",
+        "System Design",
+        "Cloud (AWS, Azure, GCP)",
+        "Distributed Systems"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Kubernetes",
+        "CI/CD",
+        "Jira"
+      ],
+      "student_advice": "German big tech offices are growing. Focus on system design and distributed systems.",
+      "job_market_2026": "Strong",
+      "recruiters_prioritize": "System Design skills;Projects;Communication skills",
+      "cv_standout": "Strong measurable projects;System design experience;Open-source contributions",
+      "common_mistakes": "Not understanding German work culture",
+      "hiring_domains": [
+        "Backend Development",
+        "Cloud & DevOps",
+        "FinTech"
+      ],
+      "competitive_domains": [
+        "Backend Development"
+      ],
+      "best_learning_companies": "Big tech companies;Startups",
+      "market_opinion": "Strong",
+      "under_supplied_skills": [
+        "Event-driven architectures",
+        "Kafka"
+      ]
+    },
+    {
+      "id": 66,
+      "timestamp": "2026/02/25 7:30:00 PM UTC+0",
+      "level": "Mid-level",
+      "company_type": "Startup",
+      "country": "USA",
+      "years_experience": 4,
+      "programming_language": "Python",
+      "programming_languages": [
+        "Python",
+        "JavaScript / TypeScript",
+        "SQL"
+      ],
+      "technical_skills": [
+        "AI / Machine Learning",
+        "Full Stack",
+        "Cloud (AWS, Azure, GCP)",
+        "Data Engineering"
+      ],
+      "tools_students": [
+        "Git",
+        "Docker",
+        "Linux",
+        "Jira",
+        "Testing frameworks"
+      ],
+      "student_advice": "Be adaptable. In startups, you'll wear many hats. Embrace it.",
+      "job_market_2026": "Competitive but rewarding",
+      "recruiters_prioritize": "Projects;GitHub portfolio;Communication skills",
+      "cv_standout": "Strong measurable projects;GitHub portfolio;Internship experience",
+      "common_mistakes": "Not being proactive enough",
+      "hiring_domains": [
+        "AI / Machine Learning",
+        "Web Development",
+        "SaaS / B2B Platforms"
+      ],
+      "competitive_domains": [
+        "AI / ML",
+        "Full Stack"
+      ],
+      "best_learning_companies": "Startups;Mid-size companies",
+      "market_opinion": "Competitive but rewarding",
+      "under_supplied_skills": [
+        "AI product management",
+        "Technical leadership"
+      ]
+    }
+  ]
+}
+
+  
